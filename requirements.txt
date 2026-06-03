@@ -1,0 +1,24 @@
+streamlit==1.38.0
+requests==2.32.3
+Pillow==10.4.0
+PyMuPDF==1.24.7
+reportlab==4.2.2
+chromadb==0.4.24
+sentence-transformers==3.2.1
+torch==2.3.1  # or cpu-only: torch==2.3.1+cpu (if no GPU)
+
+# Core
+streamlit>=1.39.0
+requests>=2.31.0
+Pillow>=10.0.0
+PyMuPDF>=1.24.10
+
+# Data & JSON utilities
+numpy>=1.26.0
+
+# Vector Database (RAG)
+chromadb>=0.5.4
+sentence-transformers>=3.1.1
+
+# Optional: for PDF/JSON safety and logging
+tqdm>=4.66.1
